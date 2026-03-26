@@ -1,0 +1,145 @@
+import { Product, Category } from './types';
+
+export const CATEGORIES: Category[] = [
+  { id: 'groceries', name: 'Groceries', icon: 'Apple', image: 'https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&q=80&w=400' },
+  { id: 'electronics', name: 'Electronics', icon: 'Smartphone', image: 'https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&q=80&w=400' },
+  { id: 'home', name: 'Home & Kitchen', icon: 'Utensils', image: 'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&q=80&w=400' },
+  { id: 'fashion', name: 'Fashion', icon: 'Shirt', image: 'https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&q=80&w=400' },
+  { id: 'beauty', name: 'Beauty', icon: 'Sparkles', image: 'https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&q=80&w=400' },
+  { id: 'toys', name: 'Toys', icon: 'Gamepad2', image: 'https://images.unsplash.com/photo-1532330393533-443990a51d10?auto=format&fit=crop&q=80&w=400' },
+  { id: 'patio', name: 'Patio & Garden', icon: 'Sun', image: 'https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&q=80&w=400' },
+  { id: 'auto', name: 'Auto & Tires', icon: 'Car', image: 'https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&q=80&w=400' },
+];
+
+export const PRODUCTS: Product[] = [
+  {
+    id: 'p1',
+    name: 'Premium Organic Coffee Beans',
+    description: 'Ethically sourced, medium roast coffee beans with notes of chocolate and caramel.',
+    price: 18.99,
+    originalPrice: 24.99,
+    rating: 4.8,
+    reviewsCount: 1250,
+    image: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&q=80&w=600',
+    category: 'Groceries',
+    stock: 15,
+    isTrending: true,
+    tags: ['Organic', 'Fair Trade']
+  },
+  {
+    id: 'p2',
+    name: 'Wireless Noise Cancelling Headphones',
+    description: 'Experience pure sound with our latest noise-cancelling technology and 40-hour battery life.',
+    price: 199.99,
+    originalPrice: 249.99,
+    rating: 4.9,
+    reviewsCount: 3420,
+    image: 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&q=80&w=600',
+    category: 'Electronics',
+    stock: 5,
+    isBestDeal: true,
+    tags: ['Wireless', 'Bluetooth']
+  },
+  {
+    id: 'p3',
+    name: 'Smart Kitchen Air Fryer',
+    description: 'Cook your favorite meals with 90% less oil. Large 5.8qt capacity for family meals.',
+    price: 89.99,
+    originalPrice: 129.99,
+    rating: 4.7,
+    reviewsCount: 890,
+    image: 'https://images.unsplash.com/photo-1585515320310-259814833e62?auto=format&fit=crop&q=80&w=600',
+    category: 'Home & Kitchen',
+    stock: 20,
+    isTrending: true
+  },
+  {
+    id: 'p4',
+    name: 'Minimalist Cotton T-Shirt',
+    description: 'Ultra-soft, 100% organic cotton tee. Perfect for everyday wear.',
+    price: 24.99,
+    rating: 4.5,
+    reviewsCount: 560,
+    image: 'https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&q=80&w=600',
+    category: 'Fashion',
+    stock: 50,
+    tags: ['Sustainable']
+  },
+  {
+    id: 'p5',
+    name: 'Hydrating Face Serum',
+    description: 'Advanced formula with hyaluronic acid for deep hydration and glowing skin.',
+    price: 34.99,
+    originalPrice: 45.00,
+    rating: 4.6,
+    reviewsCount: 2100,
+    image: 'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&q=80&w=600',
+    category: 'Beauty',
+    stock: 12,
+    isBestDeal: true
+  },
+  {
+    id: 'p6',
+    name: 'Mechanical Gaming Keyboard',
+    description: 'RGB backlit mechanical keyboard with tactile switches for ultimate gaming performance.',
+    price: 79.99,
+    rating: 4.8,
+    reviewsCount: 1540,
+    image: 'https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?auto=format&fit=crop&q=80&w=600',
+    category: 'Electronics',
+    stock: 8,
+    isTrending: true
+  },
+  {
+    id: 'p7',
+    name: 'Ultra HD 4K Smart TV - 55"',
+    description: 'Stunning 4K resolution with HDR support and built-in streaming apps.',
+    price: 399.99,
+    originalPrice: 549.99,
+    rating: 4.7,
+    reviewsCount: 2850,
+    image: 'https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&q=80&w=600',
+    category: 'Electronics',
+    stock: 10,
+    isTrending: true
+  },
+  {
+    id: 'p8',
+    name: 'Stainless Steel Cookware Set',
+    description: '12-piece professional grade cookware set with heat-resistant handles.',
+    price: 149.99,
+    originalPrice: 199.99,
+    rating: 4.9,
+    reviewsCount: 1120,
+    image: 'https://images.unsplash.com/photo-1584990333910-ef908182ef83?auto=format&fit=crop&q=80&w=600',
+    category: 'Home & Kitchen',
+    stock: 15,
+    isBestDeal: true
+  },
+  {
+    id: 'p9',
+    name: 'Ergonomic Office Chair',
+    description: 'Breathable mesh back with lumbar support and adjustable armrests.',
+    price: 129.99,
+    originalPrice: 179.99,
+    rating: 4.6,
+    reviewsCount: 940,
+    image: 'https://images.unsplash.com/photo-1505797149-43b0069ec26b?auto=format&fit=crop&q=80&w=600',
+    category: 'Home & Kitchen',
+    stock: 25,
+    isTrending: true
+  },
+  {
+    id: 'p10',
+    name: 'Outdoor Patio Dining Set',
+    description: 'Weather-resistant 5-piece set with comfortable cushions and glass-top table.',
+    price: 499.99,
+    originalPrice: 699.99,
+    rating: 4.8,
+    reviewsCount: 430,
+    image: 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&q=80&w=600',
+    category: 'Patio & Garden',
+    stock: 5,
+    isBestDeal: true
+  }
+];
